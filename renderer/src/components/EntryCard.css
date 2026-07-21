@@ -1,0 +1,104 @@
+.entry-card {
+    background-color: var(--color-bg-panel);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.entry-card-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--color-text);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.entry-card-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin: 0.3rem 0;
+}
+
+.entry-card-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.entry-btn {
+    background: none;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    padding: 0.35rem 0.75rem;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+}
+
+.entry-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.entry-btn-danger:hover {
+    border-color: var(--color-danger);
+    color: var(--color-danger);
+}
+
+.entry-form-input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 3px;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+}
+
+.entry-form-input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+}
+
+.add-entry-card {
+    background-color: var(--color-bg-panel);
+    border: 1px dashed var(--color-border);
+    border-radius: 4px;
+    padding: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.add-entry-card h3 {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 1rem;
+}
+
+.add-entry-submit {
+    background-color: var(--color-accent);
+    border: none;
+    color: var(--color-bg);
+    padding: 0.6rem 1.25rem;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.add-entry-submit:hover {
+    background-color: #c9392c;
+}

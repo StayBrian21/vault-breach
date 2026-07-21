@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Barlow:wght@400;600;700&display=swap');
+
+:root {
+  --color-bg: #111111;
+  --color-bg-panel: #321a18;
+  --color-border: #4f2420;
+  --color-accent: #e34c3e;
+  --color-text: #eedfd2;
+  --color-text-muted: #b8a89f;
+  --color-danger: #e34c3e;
+
+  --font-heading: 'Pirata One', serif;
+  --font-body: 'Barlow', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}

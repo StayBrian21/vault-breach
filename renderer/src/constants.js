@@ -1,0 +1,1 @@
+export const CATEGORIAS = ['Educación', 'Streaming', 'VideoJuegos', 'Servicios en el hogar', 'Personal']

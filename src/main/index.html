@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Password Manager</title>
+</head>
+
+<body>
+    <h1>Vault</h1>
+
+    <input type="password" id="inputPassword" placeholder="Contraseña maestra">
+    <button id="btnAbrir">Abrir vault</button>
+
+    <pre id="resultado"></pre>
+
+    <script>
+        const resultado = document.getElementById('resultado');
+        const inputPassword = document.getElementById('inputPassword');
+
+        document.getElementById('btnAbrir').addEventListener('click', async () => {
+            const password = inputPassword.value;
+
+            try {
+                const data = await window.vaultAPI.openVault(password);
+                resultado.textContent = JSON.stringify(data, null, 2);
+            } catch (err) {
+                resultado.textContent = 'Error: ' + err.message;
+            }
+        });
+    </script>
+</body>
+
+</html>
